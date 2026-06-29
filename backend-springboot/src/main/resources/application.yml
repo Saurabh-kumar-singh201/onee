@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/onoe}
+
+jwt:
+  secret: ${JWT_SECRET:defaultSecretKeyThatShouldBeChangedInProduction}
+  expiration: 86400000
+
+cloudinary:
+  cloud-name: ${CLOUDINARY_CLOUD_NAME:default}
+  api-key: ${CLOUDINARY_API_KEY:default}
+  api-secret: ${CLOUDINARY_API_SECRET:default}
+
+ai:
+  verification:
+    api-url: ${AI_VERIFICATION_API_URL:http://localhost:8000}
